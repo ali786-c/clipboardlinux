@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.db
+error_log.txt
+crash_log.txt
+.DS_Store
